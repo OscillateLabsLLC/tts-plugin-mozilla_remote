@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.1.3](https://github.com/OscillateLabsLLC/tts-plugin-mozilla_remote/compare/v3.1.2...v3.1.3) (2026-12-12)
+
+
+### Documentation
+
+* mark the repository as archived ([86c44ab](https://github.com/OscillateLabsLLC/tts-plugin-mozilla_remote/commit/86c44abfe77138317dc4f4c7d1e62d0f60754174))
+* mark the repository as archived ([aee06c4](https://github.com/OscillateLabsLLC/tts-plugin-mozilla_remote/commit/aee06c4dabcbcb13b76e07749e5e9d7c9d18ec13))
+
 ## [3.1.2](https://github.com/OscillateLabsLLC/tts-plugin-mozilla_remote/compare/v3.1.1...v3.1.2) (2026-11-04)
 
 
