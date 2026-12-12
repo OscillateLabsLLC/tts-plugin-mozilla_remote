@@ -1,6 +1,10 @@
 # Mozilla/Coqui TTS Plugin for OVOS or Neon
 
-[![Status: Security Fixes Only](https://img.shields.io/badge/status-security%20fixes%20only-orange)](https://github.com/OscillateLabsLLC/.github/blob/main/SUPPORT_STATUS.md)
+[![Status: Archived](https://img.shields.io/badge/status-archived-lightgrey)](https://github.com/OscillateLabsLLC/.github/blob/main/SUPPORT_STATUS.md)
+
+> [!WARNING]
+> **This repository is archived and gets no more updates, including security fixes.**
+> It is a fork of [NeonGeckoCom/neon-tts-plugin-mozilla_remote](https://github.com/NeonGeckoCom/neon-tts-plugin-mozilla_remote). Use the upstream plugin, or [ovos-tts-plugin-coqui](https://github.com/OpenVoiceOS/ovos-tts-plugin-coqui) if you want the plugin to load the model itself. Published releases stay installable, but they get no fixes.
 
 TTS Plugin for Remote Mozilla or Coqui Text-to-Speech. Note that this module requires a local or remote API server to be available.
 
